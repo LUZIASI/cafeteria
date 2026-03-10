@@ -132,3 +132,21 @@ color: rgb(12, 8, 8);
     cursor: pointer;
     margin-top: 20px;
 }
+.card{
+     display: flex;
+  flex-direction: row;
+  margin: 150px;
+  flex-direction: row;
+ display: inline-block; 
+  margin: 10px;
+  text-align: center; 
+  align-items: center;
+ margin-top: 0px;
+}
+.container {
+  display: flex;
+  justify-content: center; 
+  align-items: center;     
+  height: 100vh;           
+  
+}
